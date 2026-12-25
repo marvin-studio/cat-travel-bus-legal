@@ -4,31 +4,46 @@
 <meta name="referrer" content="no-referrer">
 <title>Contact support · Cat Travel Bus</title>
 <style>:root{color-scheme:light;background:#fff;color:#000}
-body{background:#fff;color:#000;margin:0 auto;max-width:45rem;padding:clamp(1.75rem,6vw,4.5rem) clamp(1.25rem,5vw,2.25rem);font:1.0625rem/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
-.byline,footer{display:flex;flex-wrap:wrap;align-items:baseline;gap:.45rem 1.5rem;font-size:.9375rem}
-.byline{justify-content:space-between}.byline span{font-weight:600}
-h1,h2{line-height:1.25;text-wrap:balance}
-h1{font-size:clamp(2rem,5vw,2.5rem);letter-spacing:-.03em;margin:1.6rem 0 .5rem}
-h2{font-size:1.35em;letter-spacing:-.015em;margin:2.1rem 0 .7rem;scroll-margin-top:1.5rem}
+body{background:#fff;color:#000;margin:0 auto;max-width:44rem;padding:clamp(1.5rem,6vw,4rem) clamp(1.25rem,5vw,2.5rem);font:1.0625rem/1.66 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+.byline,.switch,nav,footer,.directory div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1.3rem;font-size:.9375rem}
+.byline{justify-content:space-between;gap:.15rem .8rem}
+.byline span{font-weight:650}
+nav{margin-bottom:1.25rem}
+.switch a,nav a,footer a{display:inline-block;padding:.32rem 0}
+h1,h2,h3{line-height:1.27;text-wrap:balance}
+h1{font-size:clamp(2rem,5vw,2.5rem);letter-spacing:-.035em;margin:1.5rem 0 .5rem}
+h2{font-size:1.35em;letter-spacing:-.015em;margin:2.2rem 0 .8rem}
+h3{font-size:1.05em;margin:1.55rem 0 .55rem}
 p{margin:0 0 1rem}
-.preview,.document>p:first-child{font-size:.9375rem;line-height:1.55;text-wrap:balance}
+.preview,.document>p:first-child{font-size:.9375rem;line-height:1.55}
 .preview{margin:.65rem 0;font-style:italic}
-.document>p:first-child{margin-bottom:1.65rem}
+.document>p:first-child{margin-bottom:.55rem}
+.document>p:nth-child(2){margin-bottom:1.65rem;text-wrap:pretty}
 a,a:visited,summary{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
-a:hover,summary:hover{text-decoration:underline;text-underline-offset:.18em}
+a:hover,summary:hover{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:2px}
 :focus-visible{outline:2px solid currentColor;outline-offset:4px}
-#licenses{scroll-margin-top:1.5rem}
-summary{cursor:pointer;padding:.55rem 0;font-weight:600;line-height:1.5}
-pre{white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;font: .875rem/1.6 ui-monospace,monospace;margin:.5rem 0 1.5rem}
-footer{margin-top:3rem}
-@media(max-width:36rem){body{font-size:1rem}h1{margin-top:1.25rem}h2{font-size:1.25rem}.byline,.preview{font-size:.875rem}.byline{column-gap:.65rem}summary{text-wrap:balance}}
-@media print{body{padding:0;font:11pt/1.5 Georgia,serif;max-width:none}footer,.byline a{display:none}h1,h2,summary{break-after:avoid-page}p{orphans:3;widows:3}pre{font-size:9pt}}
+[id]{scroll-margin-top:1.5rem}
+#contact:target{outline:2px solid currentColor;outline-offset:3px}
+.document p:target,.document h2:target{box-shadow:-.25rem 0 0 currentColor;padding-left:.8rem}
+details{border-top:1px solid #ccc}
+details:last-of-type{border-bottom:1px solid #ccc}
+summary{cursor:pointer;padding:.78rem 0;font-weight:600;line-height:1.5}
+details p{margin:.2rem 0 1.2rem}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;font:.875rem/1.6 ui-monospace,monospace;margin:.5rem 0 1.5rem}
+footer{margin-top:2.4rem;border-top:1px solid #bbb;padding:1.1rem 0}
+footer.directory{display:grid;gap:.45rem}
+@media(max-width:36rem){body{font-size:1rem}h1{margin-top:1rem}h2{font-size:1.25rem}.byline,.switch,nav,.preview{font-size:.9rem}.switch,nav{column-gap:.9rem}summary{text-wrap:balance}}
+@media print{body{padding:0;font:11pt/1.5 Georgia,serif;max-width:none}footer:not(.directory),nav,.switch{display:none}h1,h2,h3,summary{break-after:avoid-page}p{orphans:3;widows:3}pre{font-size:9pt}.document p:target,.document h2:target{box-shadow:none;padding:0}}
 </style></head>
 <body><main>
 <header><div class="byline"><span>Cat Travel Bus</span></div><h1>Contact support</h1></header>
 <p>For help with Cat Travel Bus, feedback or privacy requests, email <a href="mailto:purrkitestudio@gmail.com">purrkitestudio@gmail.com</a>.</p>
 <p>If you’re reporting a problem, please include your device model, app version and a brief description of what happened.</p>
-<p>Please leave out passwords, verification codes and identity documents.</p>
+<p>Please leave out passwords, verification codes, save keys, payment details and identity documents.</p>
 </main>
-<footer><a href="privacy.html">Privacy Policy</a><a lang="ms" href="privacy-ms.html">Notis Privasi (Bahasa Melayu)</a><a href="terms.html">Terms of Use</a></footer>
+<footer class="directory">
+<div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
+<div lang="fr"><a href="privacy-fr.html">Politique de confidentialité</a><a href="terms-fr.html">Conditions d’utilisation</a></div>
+<div lang="ms"><a href="privacy-ms.html">Notis Privasi (Bahasa Melayu)</a></div>
+</footer>
 </body></html>
