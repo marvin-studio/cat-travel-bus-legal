@@ -63,6 +63,7 @@ dialog button{position:absolute;right:-15px;top:-15px;background:#fff;width:42px
 @media(max-width:940px){.hero .intro{padding:28px 12px 30px 30px}.hero{grid-template-columns:48% 52%}.hero .view{min-height:300px}.hero p{font-size:15px}.menu,nav{gap:17px}.brand{font-size:20px}.brand img{width:42px;height:42px}}
 @media(max-width:780px){
  header{min-height:0;padding:16px 0 21px;gap:15px;flex-wrap:wrap}
+ header:not(:has(.language)){justify-content:center}
  .menu{display:contents}nav{order:3;flex:1 0 100%;justify-content:center;gap:clamp(12px,5vw,30px);font-size:13px}
  .language{padding:6px 11px;font-size:13px}
  .hero{display:flex;flex-direction:column;border-radius:22px}
